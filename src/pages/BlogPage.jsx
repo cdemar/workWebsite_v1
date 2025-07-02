@@ -18,9 +18,9 @@ const BlogPage = () => {
             Learn in Minutes with Micro-Tutorials & Tips
           </h3>
           <p className="text-lg text-zinc-300 leading-relaxed max-w-2xl mx-auto">
-            Dive into weekly micro-tutorials, 5-line Python scripts, Tailwind
-            CSS tips, and 100-word AI explainers—perfect for busy pros and
-            aspiring devs looking to learn something new in a flash.
+            Dive into bi-monthly micro-tutorials, 5-line Python scripts, and
+            100-word AI explainers—perfect for busy pros and aspiring devs
+            looking to learn something new in a flash.
           </p>
         </div>
 
