@@ -9,18 +9,18 @@ const BlogPage = () => {
 
   return (
     <div className="relative bg-gray-800 text-zinc-300 min-h-screen overflow-x-hidden">
-      <div className="container mx-auto pb-10 sm:pb-12 lg:pb-16 pt-22 sm:pt-16 md:pt-24 lg:pt-32 relative ">
+      <div className="container mx-auto pb-10 sm:pb-12 lg:pb-16 pt-22 sm:pt-16 md:pt-24 lg:pt-32 relative">
         <div className="max-w-4xl mx-auto text-center mb-16 md:mb-20">
           <h1 className="text-4xl md:text-5xl font-bold text-orange-400 mb-4">
             Byte-Sized Content
           </h1>
           <h3 className="text-2xl md:text-3xl font-semibold text-zinc-50 mb-6">
-            Learn in Minutes with Micro-Tutorials & Tips
+            Big Ideas in Small Packages
           </h3>
           <p className="text-lg text-zinc-300 leading-relaxed max-w-2xl mx-auto">
-            Dive into bi-monthly micro-tutorials, 5-line Python scripts, and
-            100-word AI explainers—perfect for busy pros and aspiring devs
-            looking to learn something new in a flash.
+            Get straight to the good stuff with fast, focused tutorials, clever
+            Python snippets, and clear-cut AI explainers—built for curious minds
+            short on time.
           </p>
         </div>
 

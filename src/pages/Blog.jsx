@@ -51,7 +51,7 @@ const Blog = () => {
 
   return (
     <article className="relative bg-gray-800 text-zinc-300 min-h-screen overflow-x-hidden">
-      <div className="container mx-auto max-w-4xl px-4 md:px-6 pb-10 sm:pb-12 lg:pb-16 pt-22 sm:pt-16 md:pt-24 lg:pt-32 relative">
+      <div className="container mx-auto max-w-6xl px-4 md:px-6 pb-10 sm:pb-12 lg:pb-16 pt-22 sm:pt-16 md:pt-24 lg:pt-32 relative">
         {post.image && (
           <img
             src={`/${post.image}`}
@@ -70,7 +70,6 @@ const Blog = () => {
           on {formattedDate}
         </p>
 
-        {/* 3. ATTACH THE onClick EVENT LISTENER TO THE DIV */}
         <div
           className="prose prose-invert lg:prose-xl text-zinc-300 max-w-none"
           dangerouslySetInnerHTML={{ __html: post.content }}
