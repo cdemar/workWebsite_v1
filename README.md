@@ -21,16 +21,17 @@ cd /path/to/your/project
 
 See which files have been changed:
 
-````bash
+```bash
 git status
 ```
 
 ### 3. Stage your changes
+
 Add specific files:
 
 ```bash
 git add filename1 filename2
-````
+```
 
 Or add all changes:
 
