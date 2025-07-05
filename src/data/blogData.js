@@ -222,6 +222,6 @@ export const blogData = [
         <li><strong>Security Brief:</strong> "GRC Basics: Why Compliance Matters for Your Startup"</li>
       </ul>
     `,
-    author: "Cory", // Add author
+    author: "Cory DeMar", // Add author
   },
 ];
