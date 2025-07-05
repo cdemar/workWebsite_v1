@@ -22,7 +22,8 @@ cd /path/to/your/project
 See which files have been changed:
 
 ````bash
-git status```
+git status
+```
 
 ### 3. Stage your changes
 Add specific files:
