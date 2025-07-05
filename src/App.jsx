@@ -6,7 +6,6 @@ import Footer from "./components/Footer";
 import BlogPage from "./pages/BlogPage";
 import Blog from "./pages/Blog";
 import ContactPage from "./pages/ContactPage";
-import ServicePage from "./pages/ServicePage";
 import LoadingPage from "./components/LoadingPage"; // Import your LoadingPage component
 
 function App() {
@@ -52,9 +51,7 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/Service" element={<ServicePage />} />
         <Route path="/Contact" element={<ContactPage />} />
-
         <Route path="/Blog" element={<BlogPage />} />
         <Route path="/Blog/:slug" element={<Blog />} />
 

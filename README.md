@@ -44,7 +44,7 @@ git add .
 Add a clear message describing the update:
 
 ```bash
-git commit -m "Update: Fixed footer responsiveness and added newsletter form"
+git commit -m "Update: "
 ```
 
 ### 5. Push to GitHub
