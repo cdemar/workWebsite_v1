@@ -139,7 +139,7 @@ const Navbar = () => {
       {isMobileMenuOpen && (
         <div className="lg:hidden bg-emerald-800 py-4 mt-2 rounded-lg shadow-xl">
           <div className="container mx-auto px-4 space-y-3">
-            {navLinks.mp((link) => (
+            {navLinks.map((link) => (
               <Link
                 key={link.id}
                 to={link.to}

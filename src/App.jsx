@@ -62,10 +62,10 @@ function App() {
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/Contact" element={<ContactPage />} />
+        <Route path="/contact" element={<ContactPage />} />
         <Route path="/book-consultation" element={<BookingPage />} />
-        <Route path="/Blog" element={<BlogPage />} />
-        <Route path="/Blog/:slug" element={<Blog />} />
+        <Route path="/blog" element={<BlogPage />} />
+        <Route path="/blog/:slug" element={<Blog />} />
 
         {/* You can also add a catch-all route for 404 pages */}
         <Route path="*" element={<NotFoundPage />} />
