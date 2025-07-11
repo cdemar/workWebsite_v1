@@ -8,6 +8,8 @@ import Blog from "./pages/Blog";
 import ContactPage from "./pages/ContactPage";
 import LoadingPage from "./components/LoadingPage"; // Import your LoadingPage component
 import BookingPage from "./pages/BookingPage";
+import TagManager from "react-gtm-module";
+import NotFoundPage from "./components/NotFoundPage";
 
 function App() {
   const [isLoading, setIsLoading] = useState(true); // State to control loading display
@@ -17,6 +19,14 @@ function App() {
     // This is where you'd put logic for things that need to load once
     // before any page content is displayed, e.g., user authentication status,
     // global configuration, or fetching a small amount of critical data.
+
+    const gtmId = import.meta.env.VITE_GTM_ID; // Use environment variable or a placeholder
+
+    const tagManagerArgs = {
+      gtmId: gtmId,
+    };
+    TagManager.initialize(tagManagerArgs);
+
     const initializeApp = async () => {
       try {
         // Simulate a network request or heavy computation
@@ -58,7 +68,7 @@ function App() {
         <Route path="/Blog/:slug" element={<Blog />} />
 
         {/* You can also add a catch-all route for 404 pages */}
-        <Route path="*" element={<div>404 Not Found</div>} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <Footer />
     </Router>
