@@ -25,7 +25,11 @@ const Navbar = () => {
     // If we're on a specific page, highlight the corresponding nav link.
     if (pathname === "/Service" || pathname.startsWith("/Service/")) {
       setActiveLink("#service");
-    } else if (pathname === "/Blog" || pathname.startsWith("/blog/")) {
+    } else if (
+      pathname === "/Blog" ||
+      pathname.startsWith("/blog/") ||
+      (pathname === "/" && hash === "#newsletter")
+    ) {
       setActiveLink("#blog");
     } else if (pathname === "/Contact") {
       setActiveLink("#contact");

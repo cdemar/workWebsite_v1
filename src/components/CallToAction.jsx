@@ -1,6 +1,8 @@
+import { Link } from "react-router-dom";
+
 const CallToAction = () => {
   return (
-    <section className="bg-orange-600 py-16 px-4 sm:px-6 lg:px-8 text-center">
+    <section className="bg-orange-700 py-16 px-4 sm:px-6 lg:px-8 text-center">
       <div className="max-w-3xl mx-auto">
         <h2 className="text-white text-4xl sm:text-5xl font-bold mb-4 leading-tight">
           Ready to eliminate manual work?
@@ -9,12 +11,10 @@ const CallToAction = () => {
           Let's discuss how our solutions can streamline your operations and
           free up your valuable time.
         </p>
-        <a
-          href="https://cal.com/abcdemar/30-min-consultation"
-          className="btn-white"
-        >
-          Get a Free Consultation
-        </a>
+
+        <Link to="/book-consultation" className="btn-white">
+          Get your Free Consultation
+        </Link>
       </div>
     </section>
   );

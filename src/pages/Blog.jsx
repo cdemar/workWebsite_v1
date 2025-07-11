@@ -1,6 +1,3 @@
-// src/pages/Blog.jsx
-
-// 1. IMPORT useNavigate ALONGSIDE THE OTHER HOOKS
 import { Link, useParams, useNavigate } from "react-router-dom";
 import { blogData } from "../data/blogData";
 import { useEffect } from "react";
@@ -8,30 +5,35 @@ import { useEffect } from "react";
 const Blog = () => {
   const { slug } = useParams();
   const post = blogData.find((blog) => blog.slug === slug);
-
-  // 2. INITIALIZE useNavigate AND DEFINE THE CLICK HANDLER
-  // Get the navigate function from React Router
   const navigate = useNavigate();
+
+  // This effect handles side-effects for when the post changes
+  useEffect(() => {
+    if (post) {
+      document.title = `${post.title} | Byte-Sized Content`;
+      window.scrollTo(0, 0);
+
+      return () => {
+        document.title = "Byte-Sized Content";
+      };
+    } else {
+      document.title = "Post Not Found";
+    }
+  }, [post]);
 
   // This function will handle clicks inside our blog content
   const handleContentClick = (e) => {
-    // Find the closest 'a' tag to where the user clicked
     const target = e.target.closest("a");
-    if (!target) return; // If the click wasn't on or inside a link, do nothing
+    if (!target) return;
 
     const href = target.getAttribute("href");
 
     // Check if the link is internal (starts with '/')
     if (href && href.startsWith("/")) {
-      e.preventDefault(); // Stop the browser from doing a full page reload
-      navigate(href); // Use React Router to navigate instead
+      e.preventDefault();
+      navigate(href);
     }
   };
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [slug]); // I also added `slug` here - it's good practice to scroll to top
-  // if the user navigates from one blog post to another.
 
   if (!post) {
     return (

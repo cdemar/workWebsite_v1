@@ -7,6 +7,7 @@ import BlogPage from "./pages/BlogPage";
 import Blog from "./pages/Blog";
 import ContactPage from "./pages/ContactPage";
 import LoadingPage from "./components/LoadingPage"; // Import your LoadingPage component
+import BookingPage from "./pages/BookingPage";
 
 function App() {
   const [isLoading, setIsLoading] = useState(true); // State to control loading display
@@ -52,6 +53,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/Contact" element={<ContactPage />} />
+        <Route path="/book-consultation" element={<BookingPage />} />
         <Route path="/Blog" element={<BlogPage />} />
         <Route path="/Blog/:slug" element={<Blog />} />
 

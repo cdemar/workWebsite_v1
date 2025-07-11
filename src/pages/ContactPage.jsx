@@ -1,4 +1,5 @@
 import { useForm, ValidationError } from "@formspree/react";
+import Title from "../components/Title";
 
 const ContactPage = () => {
   const [state, handleSubmit] = useForm(
@@ -11,6 +12,7 @@ const ContactPage = () => {
         id="contact"
         className="bg-cyan-800 text-slate-300 h-screen mb-[-5rem] sm:mb-[-4rem] overflow-hidden flex items-center"
       >
+        <Title title="Contact Us" />
         <div className="container mx-auto px-4 md:px-6">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
@@ -33,6 +35,7 @@ const ContactPage = () => {
       id="contact"
       className="bg-cyan-800 text-slate-300 h-screen mb-[-5rem] sm:mb-[-4rem] overflow-hidden flex items-center"
     >
+      <Title title="Contact Page" />
       <div className="container mx-auto px-4 md:px-6">
         <div className="max-w-3xl mx-auto text-center">
           {/* Section Heading */}

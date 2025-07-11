@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const Contact = () => {
   return (
     <section
@@ -17,25 +19,32 @@ const Contact = () => {
             </p>
 
             {/* Call to Action Buttons */}
-            <div className="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4 text-lg md:text-xl">
+            <div className="flex flex-col lg:flex-row justify-center items-center space-y-4 lg:space-y-0 lg:space-x-4 lg:text-lg">
               <div className="mt-5">
-                <a
-                  href="https://cal.com/abcdemar/30-min-consultation"
-                  className="btn-orange"
-                >
+                <Link to="/book-consultation" className="btn-orange">
                   Book a Free Consultation
-                </a>
+                </Link>
               </div>
               <div className="mt-5 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-                {" "}
-                {/* Added a new div for email/phone to maintain spacing */}
-                <a href="mailto:your-email@example.com" className="btn-white">
-                  {/* Replace with your email */}
-                  Email Us
-                </a>
-                {/*<a href="tel:+12345678901" className="btn-white">
-                  Call Us
-                </a> */}
+                <p>
+                  Email Us:{" "}
+                  <a
+                    href="mailto:abcd.demar@gmail.com"
+                    className="text-orange-400 hover:text-orange-600 font-semibold text-lg mt-auto inline-block"
+                  >
+                    abcd.demar@gmail.com
+                  </a>
+                </p>
+
+                <p>
+                  Call us:{" "}
+                  <a
+                    href="tel:+14087537847"
+                    className="text-orange-400 hover:text-orange-600 font-semibold text-lg mt-auto inline-block"
+                  >
+                    (408) 753-7847
+                  </a>
+                </p>
               </div>
             </div>
           </div>

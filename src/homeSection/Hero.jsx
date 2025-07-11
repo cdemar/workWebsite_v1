@@ -36,14 +36,17 @@ const Hero = () => {
               className="flex flex-col sm:flex-row justify-center md:justify-start items-center space-y-4 sm:space-y-0
               sm:space-x-4 md:space-x-10 sm:px-4 xl:px-6 sm:pt-2 lg:pt-5 text-lg md:text-xl"
             >
-              <a
-                href="https://cal.com/abcdemar/30-min-consultation"
+              <Link
+                to="/book-consultation"
                 className="btn-orange text-center md:w-1/2"
               >
-                Book a Free <br className="hidden md:block" />
+                Book a <br className="hidden md:block" />
                 Consultation
-              </a>
-              <Link to="/Blog" className="btn-white text-center md:w-1/2">
+              </Link>
+              <Link
+                to="/#newsletter"
+                className="btn-white text-center md:w-1/2"
+              >
                 Join our <br className="hidden md:block" />
                 Newsletter
               </Link>

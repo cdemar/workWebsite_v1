@@ -41,7 +41,7 @@ export const serviceData = [
     tagline: "Learn to Code—One Script at a Time",
     icon: "FaGraduationCap",
     cta: "Let's Learn Today",
-    calLink: "abcdemar/30-min-consultation", // Replace with your actual Cal.com link for training
-    calNamespace: "30-min-consultation", // Use the same namespace as in your Calender.jsx or .env
+    calLink: "abcdemar/15-min-training-consultation", // Replace with your actual Cal.com link for training
+    calNamespace: "15-min-training-consultation", // Use the same namespace as in your Calender.jsx or .env
   },
 ];
