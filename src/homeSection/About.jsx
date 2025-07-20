@@ -2,46 +2,52 @@ const About = () => {
   return (
     <section id="about" className="bg-gray-800 text-zinc-300 py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className="max-w-4xl xl:max-w-5xl mx-auto text-center">
           {/* Section Heading */}
           <h2 className="text-4xl md:text-5xl font-bold text-zinc-50 mb-8">
-            Approcable. Expert. Curious.
+            Adept.
+            <br className="sm:hidden" /> Benevolent.
+            <br className="sm:hidden" /> Committed.
           </h2>
-
           {/* Main About Me Content - Broken into paragraphs for readability */}
           <p className="text-lg md:text-xl leading-relaxed mb-6">
-            At ABCDEMAR, we are a{" "}
-            <strong className="text-orange-400">mission-driven team</strong>{" "}
-            deeply passionate about the power of{" "}
-            <strong className="text-orange-400">code and community</strong>. We
-            understand that navigating the world of technology can often feel
-            overwhelming, and we believe it shouldn't be.
+            Most startups face the same tech dilemma: you need professional
+            technology to compete, but you can't afford enterprise-level
+            solutions or hire a full development team.
           </p>
           <p className="text-lg md:text-xl leading-relaxed mb-6">
-            Whether you need a{" "}
-            <strong className="text-orange-400">single, powerful script</strong>{" "}
-            to automate a tedious task or a{" "}
+            That's why we created ABC DEMAR as the{" "}
+            <strong className="text-orange-400">complete tech partner</strong>{" "}
+            for growing startups. Whether you need a professional website to
+            launch, Python automation to streamline operations, or cybersecurity
+            audits to protect your data, we provide{" "}
             <strong className="text-orange-400">
-              comprehensive subscription retainer
+              enterprise-quality solutions
             </strong>{" "}
-            for ongoing development and strategic tech guidance, our core
-            promise is to{" "}
-            <strong className="text-orange-400">demystify tech</strong>. We take
-            complex problems, break them down, and translate them into clear,
-            actionable solutions, ensuring you always understand the 'how' and
-            the 'why.'
+            at startup-friendly terms.
           </p>
           <p className="text-lg md:text-xl leading-relaxed mb-6">
-            This approach empowers you to{" "}
+            We{" "}
             <strong className="text-orange-400">
-              eliminate manual work, save valuable time
+              start where you are and grow with you
             </strong>
-            , and ultimately{" "}
+            . Many of our partnerships begin with front-end development,
+            providing you with a professional web presence that can scale. As
+            your startup grows, we're ready to add automation, AI features,
+            security protocols, or even train your team to handle technical
+            tasks in-house.
+          </p>
+          <p className="text-lg md:text-xl leading-relaxed mb-6">
+            Our{" "}
+            <strong className="text-orange-400">
+              'start simple, scale smart'
+            </strong>{" "}
+            philosophy means you get clean, professional technology that evolves
+            with your business, eliminating technical headaches so you can{" "}
             <strong className="text-orange-400">
               focus on what matters most
-            </strong>{" "}
-            – driving your core business forward with confidence, free from
-            technical headaches.
+            </strong>
+            : building and growing your startup.
           </p>
         </div>
       </div>

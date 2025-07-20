@@ -2,46 +2,51 @@ export const serviceData = [
   {
     id: 1,
     title: "Python Automations",
-    tagline: "Stop repetitive tasks—run custom scripts that work for you 24/7.",
+    tagline:
+      "Eliminate repetitive tasks with custom Python scripts that work 24/7—save hours every week.",
     icon: "FaRobot",
-    cta: "Automations Packages",
-    calLink: "abcdemar/30-min-python-consultation", // Replace with your actual Cal.com link for training
-    calNamespace: "30-min-python-consultation", // Use the same namespace as in your Calender.jsx or .env
+    cta: "Save Time Together",
+    calLink: "abcdemar/30-min-python-consultation",
+    calNamespace: "30-min-python-consultation",
   },
   {
     id: 2,
     title: "Chatbot Development",
-    tagline: "Deliver smarter, secure chatbots—on-prem or cloud-hosted",
+    tagline:
+      "Smart AI chatbots that handle customer questions, boost engagement, and integrate seamlessly with your business systems.",
     icon: "FaRegCommentDots",
-    cta: "Chatbot Packages",
-    calLink: "abcdemar/30-min-chatbot-consultation", // Replace with your actual Cal.com link for training
-    calNamespace: "30-min-chatbot-consultation", // Use the same namespace as in your Calender.jsx or .env
+    cta: "Build Smart Solutions",
+    calLink: "abcdemar/30-min-chatbot-consultation",
+    calNamespace: "30-min-chatbot-consultation",
   },
   {
     id: 3,
     title: "Web Development",
-    tagline: "Launch React + Tailwind websites—fast, beautiful, hosted.",
+    tagline:
+      "Professional React + Tailwind websites that load fast, look stunning, and grow with your business.",
     icon: "FaCode",
-    cta: "Web Packages",
-    calLink: "abcdemar/30-min-website-consultation", // Replace with your actual Cal.com link for training
-    calNamespace: "30-min-website-consultation", // Use the same namespace as in your Calender.jsx or .env
+    cta: "Create Your Presence",
+    calLink: "abcdemar/30-min-website-consultation",
+    calNamespace: "30-min-website-consultation",
   },
   {
     id: 4,
     title: "Cybersecurity & Audits",
-    tagline: "Protect your data: audits, policies & phishing simulations.",
+    tagline:
+      "Comprehensive security audits, policy development, and phishing simulations to protect your business data.",
     icon: "FaShieldAlt",
-    cta: "Secure Your Business",
-    calLink: "abcdemar/30-min-cybersecurity-consultation", // Replace with your actual Cal.com link for training
-    calNamespace: "30-min-cybersecurity-consultation", // Use the same namespace as in your Calender.jsx or .env
+    cta: "Strengthen Your Defense",
+    calLink: "abcdemar/30-min-cybersecurity-consultation",
+    calNamespace: "30-min-cybersecurity-consultation",
   },
   {
     id: 5,
     title: "Individual Training Programs",
-    tagline: "Learn to Code—One Script at a Time",
+    tagline:
+      "Master coding fundamentals with personalized Python training—perfect for business owners and their teams.",
     icon: "FaGraduationCap",
-    cta: "Let's Learn Today",
-    calLink: "abcdemar/15-min-training-consultation", // Replace with your actual Cal.com link for training
-    calNamespace: "15-min-training-consultation", // Use the same namespace as in your Calender.jsx or .env
+    cta: "Let's Learn Together",
+    calLink: "abcdemar/15-min-training-consultation",
+    calNamespace: "15-min-training-consultation",
   },
 ];

@@ -5,38 +5,37 @@ import logo from "../assets/logo.svg";
 import { RiMenu4Fill, RiCloseFill } from "react-icons/ri";
 
 const navLinks = [
-  { to: "/#home", id: "home", label: "Home" },
+  { to: "/#home", id: "home", label: "Home" }, // Ensure id is present for homepage sections
   { to: "/#about", id: "about", label: "About" },
   { to: "/#service", id: "service", label: "Services" },
-  { to: "/#blog", id: "blog", label: "Blog" },
   { to: "/#contact", id: "contact", label: "Contact" },
+  { to: "/blog", id: "blog", label: "Blog" }, // Added 'id: "blog"'
 ];
 
 const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeLink, setActiveLink] = useState("");
-  const location = useLocation(); // Hook to get current URL info
+  const location = useLocation();
 
   // Effect to handle URL changes and initial scroll
   useEffect(() => {
     const { pathname, hash } = location;
 
-    // Logic to set active link based on specific pages (if applicable)
-    if (pathname === "/Service" || pathname.startsWith("/Service/")) {
-      setActiveLink("service");
-    } else if (
-      pathname === "/Blog" ||
-      pathname.startsWith("/Blog/") ||
-      (pathname === "/" && hash === "#newsletter")
-    ) {
+    // --- Revised Logic for setting activeLink ---
+    if (pathname === "/blog" || pathname.startsWith("/blog/")) {
       setActiveLink("blog");
-    } else if (pathname === "/Contact" || pathname === "/book-consultation") {
+    } else if (pathname === "/service" || pathname.startsWith("/service/")) {
+      setActiveLink("service");
+    } else if (pathname === "/contact" || pathname === "/book-consultation") {
       setActiveLink("contact");
-    } else {
-      // Otherwise (on the homepage), use the hash to set the active link.
-      // Remove the '#' before setting activeLink
+    } else if (pathname === "/") {
+      // Only apply hash logic if on the root path (homepage)
       setActiveLink(hash ? hash.substring(1) : "home");
+    } else {
+      // Fallback for any other unexpected paths, perhaps set no active link or a default
+      setActiveLink("");
     }
+    // --- End Revised Logic ---
 
     // If there's a hash in the URL, scroll to that element.
     if (hash) {
@@ -61,30 +60,39 @@ const Navbar = () => {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          // When a section enters the viewport, set its ID as the active link
-          setActiveLink(entry.target.id);
+          // Only update if we are on the homepage (pathname is '/')
+          // This prevents the observer from interfering when on dedicated pages like /blog
+          if (location.pathname === "/") {
+            setActiveLink(entry.target.id);
+          }
         }
       });
     }, observerOptions);
 
     // Observe each section on the page
+    // Only observe sections that have an 'id' property (i.e., homepage sections)
     navLinks.forEach((link) => {
-      const element = document.getElementById(link.id);
-      if (element) {
-        observer.observe(element);
+      if (link.id && link.to.startsWith("/#")) {
+        // Only observe hash links on homepage
+        const element = document.getElementById(link.id);
+        if (element) {
+          observer.observe(element);
+        }
       }
     });
 
     // Clean up the observer when the component unmounts
     return () => {
       navLinks.forEach((link) => {
-        const element = document.getElementById(link.id);
-        if (element) {
-          observer.unobserve(element);
+        if (link.id && link.to.startsWith("/#")) {
+          const element = document.getElementById(link.id);
+          if (element) {
+            observer.unobserve(element);
+          }
         }
       });
     };
-  }, []);
+  }, [location.pathname]); // Re-run observer effect if pathname changes
 
   const handleLinkClick = () => {
     setIsMobileMenuOpen(false);
@@ -109,7 +117,7 @@ const Navbar = () => {
         <nav className="hidden lg:flex bg-gray-800 rounded-full p-1.5 shadow-lg">
           {navLinks.map((link) => (
             <Link
-              key={link.id}
+              key={link.id || link.label} // Use link.id if available, otherwise link.label as fallback key
               to={link.to}
               onClick={handleLinkClick}
               className={`block px-6 py-2 rounded-full font-semibold transition-colors duration-200 ${
@@ -141,7 +149,7 @@ const Navbar = () => {
           <div className="container mx-auto px-4 space-y-3">
             {navLinks.map((link) => (
               <Link
-                key={link.id}
+                key={link.id || link.label} // Use link.id if available, otherwise link.label as fallback key
                 to={link.to}
                 onClick={handleLinkClick}
                 className={`block py-2 text-center font-semibold text-zinc-200 rounded-lg ${

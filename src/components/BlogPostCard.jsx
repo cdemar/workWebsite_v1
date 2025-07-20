@@ -19,7 +19,7 @@ const BlogPostCard = ({ post }) => {
         />
       )}
 
-      <Link to={`/Blog/${post.slug}`} className="p-6 flex flex-col flex-grow">
+      <Link to={`/blog/${post.slug}`} className="p-6 flex flex-col flex-grow">
         {/* Post Title */}
         <h3 className="text-2xl font-bold text-zinc-100 mb-2">{post.title}</h3>
 

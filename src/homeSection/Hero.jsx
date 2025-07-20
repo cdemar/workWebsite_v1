@@ -9,26 +9,24 @@ const Hero = () => {
       className="relative bg-cyan-800 text-slate-300 min-h-screen flex items-center justify-center overflow-hidden"
     >
       <div className="container mx-auto px-4 md:px-6 pb-10 sm:pb-12 lg:pb-16 pt-22 sm:pt-16 md:pt-24 lg:pt-32 relative z-20">
-        <div className="flex flex-col lg:flex-row items-center md:justify-between gap-12">
+        <div className="flex flex-col lg:flex-row items-center md:justify-between gap-10 lg:gap-0 xl:gap-6">
           {/* Left Section */}
-          <div className="text-center lg:text-left md:w-5/6 lg:w-4/5 xl:w-2/3 lg:pl-2 xl:px-10">
-            <p className="text-orange-500 font-share-tech text-base md:text-lg lg:text-xl mb-2">
-              <RiTerminalLine className="inline-block align-middle mr-2 text-2xl md:text-3xl lg:text-4xl" />
-              Hello World! We want to help you
-            </p>
-
-            <h1 className="text-slate-100 text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-2">
-              Achieve More: Eliminate Barriers and Focus on What Matters
+          <div className="text-center lg:text-left md:w-5/6 lg:w-4/5 xl:w-3/5 2xl:w-full lg:pl-2 xl:px-10">
+            <h1 className="text-slate-100 text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-10 flex items-start">
+              <RiTerminalLine className="hidden lg:block text-orange-500 font-share-tech mr-2 text-2xl md:text-3xl lg:text-3xl xl:text-4xl mt-1" />{" "}
+              <span className="flex-1">
+                Your Complete Tech Partner:
+                <br className="hidden 2xl:block" /> From Websites to Automation
+              </span>
             </h1>
 
-            <p className="font-share-tech text-orange-500 text-base md:text-lg lg:text-xl mb-4">
-              <RiTerminalLine className="inline-block align-middle mr-2 text-2xl md:text-3xl lg:text-4xl" />
-              We'll help your company
-            </p>
-
-            <h2 className="block text-xl md:text-2xl lg:text-3xl font-semibold mb-4">
-              Streamline operations by eliminating manual work and tech
-              hurdles—so you can focus on your mission and grow.
+            <h2 className="text-lg md:text-xl lg:text-2xl font-semibold mb-4 flex items-start">
+              <RiTerminalLine className="hidden lg:block text-orange-500 font-share-tech mr-2 text-2xl md:text-3xl lg:text-3xl xl:text-4xl mt-1" />{" "}
+              <span className="flex-1">
+                We handle the technical complexity—professional websites,
+                automation, AI chatbots, cybersecurity, and training—so you can
+                focus on growing your business.
+              </span>
             </h2>
 
             {/* Call to Action Buttons */}
@@ -43,10 +41,7 @@ const Hero = () => {
                 Book a <br className="hidden md:block" />
                 Consultation
               </Link>
-              <Link
-                to="/#newsletter"
-                className="btn-white text-center md:w-1/2"
-              >
+              <Link to="/#contact" className="btn-white text-center md:w-1/2">
                 Join our <br className="hidden md:block" />
                 Newsletter
               </Link>
@@ -54,11 +49,11 @@ const Hero = () => {
           </div>
 
           {/* Right Section: Image */}
-          <div className="w-full md:w-5/6 xl:w-1/3 flex justify-center lg:justify-end lg:pr-2">
+          <div className="w-full md:w-5/6 xl:w-2/5 2xl:w-fill flex justify-center lg:justify-end lg:pr-2">
             <img
               src={heroImg}
               alt="Hero Image"
-              className="max-w-xs sm:max-w-sm md:max-w-md lg:max-w-md 2xl:max-w-lg rounded-full lg:rounded-4xl shadow-2xl border-4 border-orange-500 object-cover"
+              className="max-w-xs sm:max-w-sm md:max-w-md xl:max-w-lg 2xl:max-w-xl rounded-full lg:rounded-4xl shadow-2xl border-4 border-orange-500 object-cover"
             />
           </div>
         </div>

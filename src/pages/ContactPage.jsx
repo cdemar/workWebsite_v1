@@ -19,7 +19,7 @@ const ContactPage = () => {
               Message Sent!
             </h2>
             <p className="text-2xl font-bold text-orange-500 mb-6">
-              Thanks for your message! I'll get back to you soon.
+              Thanks for your message! We'll get back to you soon.
             </p>
             <p className="text-lg md:text-xl text-zinc-300 leading-relaxed font-semibold">
               I appreciate you reaching out.

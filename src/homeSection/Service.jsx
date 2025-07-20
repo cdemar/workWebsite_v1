@@ -7,7 +7,7 @@ const Service = () => {
       <div className="container mx-auto px-4 md:px-8 lg:px-12">
         <div className="max-w-7xl mx-auto text-center mb-12">
           <h2 className="text-4xl md:text-5xl font-bold text-slate-50 mb-4">
-            How We Help
+            Our Services
           </h2>
         </div>
 

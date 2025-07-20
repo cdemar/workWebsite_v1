@@ -79,7 +79,7 @@ const Blog = () => {
         ></div>
 
         <div className="mt-12 text-center">
-          <Link to="/Blog" className="btn-green">
+          <Link to="/blog" className="btn-green">
             Back to All Blogs
           </Link>
         </div>

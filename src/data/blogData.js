@@ -186,15 +186,15 @@ export const blogData = [
   },
   {
     id: 5,
-    title: "Meet Your Developer: The Essential Guide to Cory",
+    title: "Meet our lead Developer: The Essential Guide to Cory",
     slug: "meet-your-developer-cory",
     date: "2025-07-04",
     excerpt:
       "Discover Cory, a full-stack developer with a passion for cybersecurity and a unique communication-first approach to building solutions.",
     image: "meet_your_dev.jpg",
     content: `
-      <h2>Hello Everyone, I'm Cory.</h2>
-      <p>I've been doing development since I first discovered my interest in it during community college, where I took classes in Python and Java. When I transferred to university, I expanded my knowledge with more classes in Java, Python, C, and R.</p>
+      <h2>Hello, Everyone, I'm Cory.</h2>
+      <p>I've been doing development since I first discovered my interest in it during community college, where I took classes in Python and Java. When I transferred to university, I expanded my knowledge by taking additional cources in Java, Python, C, and R.</p>
       <p>However, after graduating from university, I found myself more drawn to Python and web development (HTML, CSS, JavaScript). I'm also currently learning Lua since I do most of my programming using Neovim.</p>
       <p>Besides being a developer, I'm really interested in cybersecurity and cloud computing, specifically within AWS and Azure. I'm particularly drawn to the <strong>GRC (Governance, Risk, and Compliance)</strong> space, and I currently help companies with their Blue team security operations.</p>
       <p>For those of you who know me and my educational background, I have a BA in Communication Studies, so you might wonder why I'm now an engineer. The reason is simple: I love the ability to talk with people and not just understand what they want fixed, but to really get to know their business. My background in communications allows me to truly deliver the end product that you need.</p>
@@ -212,7 +212,7 @@ export const blogData = [
       <ul>
         <li><strong>Communication-First Approach:</strong> I translate technical solutions into business results.</li>
         <li><strong>Full-Stack Capability:</strong> From React front-ends to Python back-ends and cloud architecture.</li>
-        <li><strong>Security-Minded:</strong> Every solution built with cybersecurity best practices and GRC principles.</li>
+        <li><strong>Security-Minded:</strong> Every solution is built with cybersecurity best practices and GRC principles.</li>
       </ul>
 
       <h2>Coming Up Next:</h2>
