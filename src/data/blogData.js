@@ -186,7 +186,7 @@ export const blogData = [
   },
   {
     id: 5,
-    title: "Meet our lead Developer: The Essential Guide to Cory",
+    title: "Meet our Lead Developer: The Essential Guide to Cory",
     slug: "meet-your-developer-cory",
     date: "2025-07-04",
     excerpt:
@@ -214,14 +214,7 @@ export const blogData = [
         <li><strong>Full-Stack Capability:</strong> From React front-ends to Python back-ends and cloud architecture.</li>
         <li><strong>Security-Minded:</strong> Every solution is built with cybersecurity best practices and GRC principles.</li>
       </ul>
-
-      <h2>Coming Up Next:</h2>
-      <ul>
-        <li><strong>Tutorial:</strong> "Setting Up Your First AWS Instance in 5 Minutes"</li>
-        <li><strong>Tip:</strong> "3 Python Security Scripts Every Business Should Know"</li>
-        <li><strong>Security Brief:</strong> "GRC Basics: Why Compliance Matters for Your Startup"</li>
-      </ul>
     `,
-    author: "Cory DeMar", // Add author
+    author: "Cory DeMar",
   },
 ];

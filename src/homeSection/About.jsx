@@ -20,7 +20,7 @@ const About = () => {
             <strong className="text-orange-400">complete tech partner</strong>{" "}
             for growing startups. Whether you need a professional website to
             launch, Python automation to streamline operations, or cybersecurity
-            audits to protect your data, we provide{" "}
+            audits to protect your data. We provide{" "}
             <strong className="text-orange-400">
               enterprise-quality solutions
             </strong>{" "}
