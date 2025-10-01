@@ -8,7 +8,6 @@ const navLinks = [
   { to: "/#home", id: "home", label: "Home" }, // Ensure id is present for homepage sections
   { to: "/#about", id: "about", label: "About" },
   { to: "/#service", id: "service", label: "Services" },
-  { to: "/#contact", id: "contact", label: "Contact" },
   { to: "/blog", id: "blog", label: "Blog" }, // Added 'id: "blog"'
 ];
 
@@ -26,7 +25,7 @@ const Navbar = () => {
       setActiveLink("blog");
     } else if (pathname === "/service" || pathname.startsWith("/service/")) {
       setActiveLink("service");
-    } else if (pathname === "/contact" || pathname === "/book-consultation") {
+    } else if (pathname === "/contact") {
       setActiveLink("contact");
     } else if (pathname === "/") {
       // Only apply hash logic if on the root path (homepage)
@@ -131,7 +130,7 @@ const Navbar = () => {
           ))}
         </nav>
 
-        <Link to="/Contact" className="btn-orange hidden lg:block">
+        <Link to="/#contact" className="btn-orange hidden lg:block">
           Contact Us
         </Link>
 
@@ -162,7 +161,7 @@ const Navbar = () => {
               </Link>
             ))}
             <Link
-              to="/Contact"
+              to="/#contact"
               onClick={handleLinkClick}
               className="block py-2 text-center font-semibold text-white bg-orange-600 hover:bg-orange-700 rounded-lg"
             >

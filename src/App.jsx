@@ -7,7 +7,6 @@ import BlogPage from "./pages/BlogPage";
 import Blog from "./pages/Blog";
 import ContactPage from "./pages/ContactPage";
 import LoadingPage from "./components/LoadingPage"; // Import your LoadingPage component
-import BookingPage from "./pages/BookingPage";
 import TagManager from "react-gtm-module";
 import NotFoundPage from "./components/NotFoundPage";
 
@@ -63,7 +62,6 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/contact" element={<ContactPage />} />
-        <Route path="/book-consultation" element={<BookingPage />} />
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<Blog />} />
 

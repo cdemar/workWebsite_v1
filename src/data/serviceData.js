@@ -1,52 +1,38 @@
 export const serviceData = [
   {
     id: 1,
-    title: "Python Automations",
-    tagline:
-      "Eliminate repetitive tasks with custom Python scripts that work 24/7—save hours every week.",
-    icon: "FaRobot",
-    cta: "Save Time Together",
-    calLink: "abcdemar/30-min-python-consultation",
-    calNamespace: "30-min-python-consultation",
+    icon: "FaRocket", // Using FaRocket for Launch
+    title: "Phase 1: Launch Your Foundation",
+    description:
+      "For new businesses and ideas. We'll build your core presence and make sure it's secure from day one.",
+    services: [
+      "Professional Website Development",
+      "Foundational Cybersecurity & Audits",
+      "Initial Business & Tech Strategy",
+    ],
   },
   {
     id: 2,
-    title: "Chatbot Development",
-    tagline:
-      "Smart AI chatbots that handle customer questions, boost engagement, and integrate seamlessly with your business systems.",
-    icon: "FaRegCommentDots",
-    cta: "Build Smart Solutions",
-    calLink: "abcdemar/30-min-chatbot-consultation",
-    calNamespace: "30-min-chatbot-consultation",
+    icon: "FaCogs", // Using FaCogs for Automate/Gears
+    title: "Phase 2: Automate & Grow",
+    description:
+      "For businesses that are running and ready to scale. We'll build systems to save you time and improve engagement.",
+    services: [
+      "Custom Python Automations",
+      "AI Chatbot Development",
+      "SEO & Growth Analytics",
+    ],
   },
   {
     id: 3,
-    title: "Web Development",
-    tagline:
-      "Professional React + Tailwind websites that load fast, look stunning, and grow with your business.",
-    icon: "FaCode",
-    cta: "Create Your Presence",
-    calLink: "abcdemar/30-min-website-consultation",
-    calNamespace: "30-min-website-consultation",
-  },
-  {
-    id: 4,
-    title: "Cybersecurity & Audits",
-    tagline:
-      "Comprehensive security audits, policy development, and phishing simulations to protect your business data.",
-    icon: "FaShieldAlt",
-    cta: "Strengthen Your Defense",
-    calLink: "abcdemar/30-min-cybersecurity-consultation",
-    calNamespace: "30-min-cybersecurity-consultation",
-  },
-  {
-    id: 5,
-    title: "Individual Training Programs",
-    tagline:
-      "Master coding fundamentals with personalized Python training—perfect for business owners and their teams.",
-    icon: "FaGraduationCap",
-    cta: "Let's Learn Together",
-    calLink: "abcdemar/15-min-training-consultation",
-    calNamespace: "15-min-training-consultation",
+    icon: "FaSeedling", // Using FaSeedling for Scale/Empower
+    title: "Phase 3: Scale & Empower",
+    description:
+      "Our long-term partnership. We'll provide ongoing support and train your team to build self-sufficiency.",
+    services: [
+      "Ongoing Tech Support Retainers",
+      "Individual & Team Training",
+      "Advanced Security Monitoring",
+    ],
   },
 ];

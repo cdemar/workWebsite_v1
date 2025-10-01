@@ -2,7 +2,8 @@ import About from "../homeSection/About";
 import Hero from "../homeSection/Hero";
 import Service from "../homeSection/Service";
 import Title from "../components/Title";
-import ContactNews from "../homeSection/ContactNews";
+import ContactUs from "../homeSection/ContactUs";
+import Testimonials from "../homeSection/Testimonials";
 
 const Home = () => {
   return (
@@ -11,7 +12,8 @@ const Home = () => {
       <Hero />
       <About />
       <Service />
-      <ContactNews />
+      <Testimonials />
+      <ContactUs />
     </>
   );
 };

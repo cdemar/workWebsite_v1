@@ -14,6 +14,43 @@ html {
   @apply scroll-smooth scroll-pt-20 font-inter;
 }
 
+/* --- Custom Swiper Styles --- */
+div.swiper-button-next,
+div.swiper-button-prev,
+span.swiper-pagination-bullet-active {
+  @apply text-cyan-400;
+}
+
+/* On large screens (1024px and up), move the arrows further out */
+@media (min-width: 1024px) {
+  .swiper-button-next {
+    right: -2.5rem !important; /* Pushes the right arrow further out */
+  }
+  .swiper-button-prev {
+    left: -2.5rem !important; /* Pushes the left arrow further out */
+  }
+}
+
+/* On smaller screens, make the arrows slightly smaller */
+@media (max-width: 768px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 24px;
+    height: 24px;
+  }
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 24px !important;
+  }
+}
+
+/* On screens smaller than 1024px (Tailwind's 'lg' breakpoint), hide the dots */
+@media (max-width: 1023px) {
+  .swiper-pagination {
+    display: none !important;
+  }
+}
+
 /* Components */
 .btn-orange {
   @apply text-white bg-orange-600 hover:bg-orange-700 font-bold transition-colors 
