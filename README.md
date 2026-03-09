@@ -19,6 +19,11 @@ cd /path/to/your/project
 
 ### 2. Check status (optional)
 
+first time putting into git:
+```bash
+git init
+```
+
 See which files have been changed:
 
 ```bash
